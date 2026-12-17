@@ -14,6 +14,20 @@ internal static class Program
     private static void Main(string[] args)
     {
         ApplicationConfiguration.Initialize();
+        if (args is ["--lab4", var json, "--snapshot", var png])
+        {
+            using var image = Lab4Form.Run(Lab4Config.Load(json), out string summary);
+            image.Save(png, System.Drawing.Imaging.ImageFormat.Png);
+            Console.WriteLine(summary);
+            return;
+        }
+        if (args.Length == 1 && args[0].EndsWith(".json", StringComparison.OrdinalIgnoreCase))
+        {
+            using var lab4 = new Lab4Form();
+            lab4.Shown += (_, _) => lab4.Open(args[0]);
+            Application.Run(lab4);
+            return;
+        }
         var form = new MainForm();
         var options = StartupOptions.Parse(args);
         form.Shown += (_, _) => options.Apply(form);

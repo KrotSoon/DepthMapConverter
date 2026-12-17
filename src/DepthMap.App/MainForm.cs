@@ -82,6 +82,12 @@ public sealed class MainForm : Form
         file.DropDownItems.Add(new ToolStripSeparator());
         file.DropDownItems.Add(Item("Выход", Keys.Alt | Keys.F4, (_, _) => Close()));
 
+        file.DropDownItems.Insert(0, Item("ЛР4 — открыть окно Canvas", Keys.Control | Keys.L, (_, _) =>
+        {
+            using var lab4 = new Lab4Form();
+            lab4.ShowDialog(this);
+        }));
+
         var view = new ToolStripMenuItem("&Вид");
         AddModeItem(view, "Облако точек", RenderMode.Points, Keys.D1);
         AddModeItem(view, "Каркас", RenderMode.Wireframe, Keys.D2);

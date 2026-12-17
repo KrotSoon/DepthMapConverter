@@ -10,6 +10,9 @@ internal static class TestData
             string direct = Path.Combine(dir.FullName, fileName);
             if (File.Exists(direct)) return direct;
 
+            string inData = Path.Combine(dir.FullName, "data", fileName);
+            if (File.Exists(inData)) return inData;
+
             string inFolder = Path.Combine(dir.FullName, "МТСиВР", "DepthMaps1-20", fileName);
             if (File.Exists(inFolder)) return inFolder;
         }

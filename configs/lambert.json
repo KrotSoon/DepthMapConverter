@@ -1,0 +1,55 @@
+{
+  "input": {
+    "file_name": "../data/DepthMap_8.dat"
+  },
+  "output": {
+    "file_name": "../results/DepthMap_8.ply",
+    "format": "ply"
+  },
+  "reflection_model": {
+    "type": "lambert",
+    "diffuse": 0.83,
+    "specular": 0.55,
+    "shininess": 36,
+    "roughness_degrees": 45
+  },
+  "light": {
+    "direction": [
+      0.35,
+      0.55,
+      1
+    ],
+    "color": [
+      255,
+      255,
+      255
+    ],
+    "intensity": 1
+  },
+  "camera": {
+    "position": [
+      0,
+      0,
+      500
+    ],
+    "target": [
+      0,
+      0,
+      -320
+    ]
+  },
+  "render": {
+    "width": 900,
+    "height": 680,
+    "material_color": [
+      184,
+      203,
+      222
+    ],
+    "background": [
+      30,
+      33,
+      40
+    ]
+  }
+}
