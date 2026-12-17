@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>DepthMap.App</RootNamespace>
+    <AssemblyName>DepthMapConverter</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DepthMap.Core\DepthMap.Core.csproj" />
+    <ProjectReference Include="..\DepthMap.Input\DepthMap.Input.csproj" />
+    <ProjectReference Include="..\DepthMap.Processing\DepthMap.Processing.csproj" />
+    <ProjectReference Include="..\DepthMap.Formats\DepthMap.Formats.csproj" />
+    <ProjectReference Include="..\DepthMap.Rendering\DepthMap.Rendering.csproj" />
+    <ProjectReference Include="..\DepthMap.Pipeline\DepthMap.Pipeline.csproj" />
+  </ItemGroup>
+
+</Project>

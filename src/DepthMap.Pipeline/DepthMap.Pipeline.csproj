@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>DepthMap.Pipeline</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DepthMap.Core\DepthMap.Core.csproj" />
+    <ProjectReference Include="..\DepthMap.Input\DepthMap.Input.csproj" />
+    <ProjectReference Include="..\DepthMap.Processing\DepthMap.Processing.csproj" />
+    <ProjectReference Include="..\DepthMap.Formats\DepthMap.Formats.csproj" />
+  </ItemGroup>
+
+</Project>
